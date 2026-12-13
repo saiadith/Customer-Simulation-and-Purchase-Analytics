@@ -1,4 +1,4 @@
-# 🛍️ E-commerce Customer Analytics System
+# 🛍️ E-commerce Customer Analytical System
 
 A comprehensive real-time analytics platform for analyzing customer purchasing patterns, seasonal trends, and abandoned cart characteristics to improve conversion rates.
 
